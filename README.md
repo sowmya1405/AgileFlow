@@ -1,6 +1,13 @@
 # AgileFlow – Agile Project Management Tool
 
 AgileFlow is a full-stack Agile Project Management application designed for small teams of 3–10 members. It helps teams organize projects, manage user stories, assign tasks, track progress, and receive deadline reminders through a simple dashboard.
+##  Live Demo
+
+**Live Application:** https://agile-flow-alpha.vercel.app/
+
+**GitHub Repository:** https://github.com/sowmya1405/AgileFlow
+
+**Swagger API Documentation:** https://agileflow-api.onrender.com/api-docs
 
 ## 1. Project Overview
 
